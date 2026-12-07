@@ -33,6 +33,7 @@ export default function Nav() {
     { href: '/#branches',   label: 'Branches' },
     { href: '/#ministries', label: 'Ministries' },
     { href: '/#gallery',    label: 'Gallery' },
+    { href: '/events',      label: 'Events' },
     { href: '/contact',     label: 'Contact Us' },
   ];
 
