@@ -95,40 +95,44 @@ export default function EventsPage() {
 
                     {/* Info */}
                     <div className="ep__card-info">
-                      <h2 className="ep__card-title">{event.title}</h2>
-                      <div className="ep__card-meta">
-                        <span className="ep__meta-item">
-                          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="15" height="15">
-                            <rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M5 1v4M11 1v4M2 8h12"/>
-                          </svg>
-                          {weekday}, {day} {month} {year}
-                        </span>
-                        <span className="ep__meta-item">
-                          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="15" height="15">
-                            <circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 1.5"/>
-                          </svg>
-                          {time}
-                        </span>
-                        {event.location && (
+                      <div className="ep__card-left">
+                        <h2 className="ep__card-title">{event.title}</h2>
+                        {event.description && (
+                          <p className="ep__card-desc">{event.description}</p>
+                        )}
+                      </div>
+                      <div className="ep__card-right">
+                        <div className="ep__card-meta">
                           <span className="ep__meta-item">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="16" height="16">
+                              <rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M5 1v4M11 1v4M2 8h12"/>
+                            </svg>
+                            {weekday}, {day} {month} {year}
+                          </span>
+                          <span className="ep__meta-item">
+                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="16" height="16">
+                              <circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 1.5"/>
+                            </svg>
+                            {time}
+                          </span>
+                          {event.location && (
+                            <span className="ep__meta-item">
+                              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="16" height="16">
+                                <path d="M8 14s-5-4.5-5-8a5 5 0 0 1 10 0c0 3.5-5 8-5 8z"/><circle cx="8" cy="6" r="1.5"/>
+                              </svg>
+                              {event.location}
+                            </span>
+                          )}
+                        </div>
+                        {event.mapUrl && (
+                          <a href={event.mapUrl} target="_blank" rel="noopener noreferrer" className="btn btn--primary ep__card-btn">
                             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="15" height="15">
                               <path d="M8 14s-5-4.5-5-8a5 5 0 0 1 10 0c0 3.5-5 8-5 8z"/><circle cx="8" cy="6" r="1.5"/>
                             </svg>
-                            {event.location}
-                          </span>
+                            Get Directions
+                          </a>
                         )}
                       </div>
-                      {event.description && (
-                        <p className="ep__card-desc">{event.description}</p>
-                      )}
-                      {event.mapUrl && (
-                        <a href={event.mapUrl} target="_blank" rel="noopener noreferrer" className="btn btn--primary ep__card-btn">
-                          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" width="15" height="15">
-                            <path d="M8 14s-5-4.5-5-8a5 5 0 0 1 10 0c0 3.5-5 8-5 8z"/><circle cx="8" cy="6" r="1.5"/>
-                          </svg>
-                          Get Directions
-                        </a>
-                      )}
                     </div>
                   </article>
                 );

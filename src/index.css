@@ -2810,35 +2810,47 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 
 /* Info section */
 .ep__card-info {
-  padding: clamp(24px, 4vw, 40px);
+  padding: clamp(24px, 4vw, 48px);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
 }
+.ep__card-left { min-width: 0; }
 .ep__card-title {
   font-family: var(--f-serif);
   font-size: clamp(28px, 4vw, 52px);
   font-weight: 400;
   color: var(--c-ink);
-  margin: 0 0 20px;
+  margin: 0 0 16px;
   line-height: 1.1;
+}
+.ep__card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+  flex-shrink: 0;
 }
 .ep__card-meta {
   display: flex;
-  gap: 24px;
-  flex-wrap: wrap;
-  margin-bottom: 24px;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
 }
 .ep__meta-item {
   display: flex;
   align-items: center;
-  gap: 7px;
-  font-size: clamp(14px, 1.4vw, 18px);
+  gap: 8px;
+  font-size: clamp(14px, 1.4vw, 17px);
   color: var(--c-muted);
+  white-space: nowrap;
 }
 .ep__card-desc {
   font-size: clamp(15px, 1.4vw, 18px);
   line-height: 1.7;
   color: var(--c-ink-2);
-  margin: 0 0 28px;
-  max-width: 680px;
+  margin: 0;
 }
 .ep__card-btn {
   display: inline-flex;
@@ -2856,4 +2868,14 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   }
   .ep__date-badge { top: 14px; left: 14px; padding: 10px 12px; min-width: 52px; }
   .ep__badge-day { font-size: 28px; }
+  .ep__card-info {
+    grid-template-columns: 1fr;
+  }
+  .ep__card-right {
+    align-items: flex-start;
+  }
+  .ep__card-meta {
+    align-items: flex-start;
+  }
+  .ep__meta-item { white-space: normal; }
 }
