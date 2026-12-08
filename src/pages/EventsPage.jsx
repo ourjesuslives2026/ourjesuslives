@@ -39,7 +39,6 @@ export default function EventsPage() {
       {/* Hero */}
       <section className="ep__hero">
         <div className="container">
-          <p className="ep__eyebrow">What's On</p>
           <h1 className="h-display ep__heading">Upcoming <em>Events</em></h1>
           <p className="lead ep__sub">
             Join us for worship, fellowship, and special gatherings across our branches.
