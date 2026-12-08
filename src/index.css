@@ -2834,9 +2834,11 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 }
 .ep__card-meta {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
-  align-items: flex-end;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 .ep__meta-item {
   display: flex;
