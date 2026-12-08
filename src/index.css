@@ -357,19 +357,19 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   display: block;
 }
 .drawer__panel .btn { margin-top: 16px; align-self: flex-start; }
-.drawer__donate-btn {
+.drawer__panel .drawer__donate-btn {
   display: inline-flex;
   align-items: center;
   margin-top: 24px;
   height: 48px;
   padding: 0 28px;
   background: var(--c-gold);
-  color: #fff !important;
-  font-family: var(--f-sans) !important;
-  font-size: 16px !important;
+  color: #fff;
+  font-family: var(--f-sans);
+  font-size: 16px;
   font-weight: 600;
   border-radius: 999px;
-  border-bottom: none !important;
+  border-bottom: none;
   align-self: flex-start;
 }
 

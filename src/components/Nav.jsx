@@ -55,16 +55,8 @@ export default function Nav() {
           ))}
         </nav>
 
-        {/* Right side — donate + secondary logo + hamburger */}
+        {/* Right side — secondary logo + hamburger */}
         <div className="nav__cta-wrap">
-          <a
-            href="https://donate.stripe.com/6oUbIT42Dadfeih1vZ9Zm01"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="nav__donate-btn"
-          >
-            Donate
-          </a>
           <span className="nav__secondary-logo">
             <img src="/assets/the-overcomes.svg" alt="The Overcomes" />
           </span>
