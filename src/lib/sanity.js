@@ -17,7 +17,7 @@ export async function getUpcomingEvents() {
   const now = new Date().toISOString()
   return client.fetch(
     `*[_type == "event" && date >= $now] | order(date asc) {
-      _id, title, date, location, description, image, link
+      _id, title, date, location, description, image, mobileImage, mapUrl
     }`,
     { now }
   )
