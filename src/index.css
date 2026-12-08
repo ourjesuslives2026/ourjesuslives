@@ -2851,7 +2851,8 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   .ep__img-desktop { display: none; }
   .ep__img-mobile {
     display: block;
-    height: clamp(300px, 90vw, 480px);
+    width: 100%;
+    height: auto;
   }
   .ep__date-badge { top: 14px; left: 14px; padding: 10px 12px; min-width: 52px; }
   .ep__badge-day { font-size: 28px; }
