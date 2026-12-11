@@ -94,7 +94,7 @@ export default function Hero() {
                 <path d="M3 8h14M7 2v3M13 2v3"/>
               </svg>
             </span>
-            Upcoming events
+            Upcoming Events
           </a>
         </div>
       </div>
