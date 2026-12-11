@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import QRCode from 'react-qr-code';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
 import { careSharePrograms } from '../data/careSharePrograms';
@@ -100,18 +101,37 @@ export default function CareSharePage() {
             to communities in the UK, Kerala, Nepal, Chennai, and Mumbai. Give today and partner with us in
             bringing hope to those who need it most.
           </p>
-          <a
-            href="https://donate.stripe.com/6oUbIT42Dadfeih1vZ9Zm01"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="cs__donate-btn"
-          >
-            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
-              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-            </svg>
-            Donate
-          </a>
-          <p className="cs__donate-note">Secure payment via Stripe · All cards accepted</p>
+          <div className="cs__donate-actions">
+            <div className="cs__donate-btn-wrap">
+              <a
+                href="https://donate.stripe.com/6oUbIT42Dadfeih1vZ9Zm01"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cs__donate-btn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+                Donate Online
+              </a>
+              <p className="cs__donate-note">Secure payment via Stripe · All cards accepted</p>
+            </div>
+
+            <div className="cs__donate-divider" aria-hidden="true">or</div>
+
+            <div className="cs__qr-wrap">
+              <div className="cs__qr-box">
+                <QRCode
+                  value="https://donate.stripe.com/6oUbIT42Dadfeih1vZ9Zm01"
+                  size={160}
+                  bgColor="#ffffff"
+                  fgColor="#0a0a0a"
+                  level="M"
+                />
+              </div>
+              <p className="cs__qr-label">Scan to donate</p>
+            </div>
+          </div>
         </div>
       </section>
 

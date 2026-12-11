@@ -1847,7 +1847,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   border-top: 1px solid var(--c-line);
 }
 .cs__donate-inner {
-  max-width: 560px;
+  max-width: 720px;
   margin: 0 auto;
   text-align: center;
 }
@@ -1893,6 +1893,51 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   font-family: var(--f-mono);
   font-size: 12px;
   letter-spacing: 0.1em;
+  color: var(--c-muted);
+}
+
+.cs__donate-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: nowrap;
+  margin-top: 8px;
+}
+
+.cs__donate-btn-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cs__donate-divider {
+  font-family: var(--f-sans);
+  font-size: 13px;
+  color: var(--c-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.cs__qr-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cs__qr-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.cs__qr-label {
+  font-family: var(--f-sans);
+  font-size: 13px;
+  letter-spacing: 0.08em;
   color: var(--c-muted);
 }
 
