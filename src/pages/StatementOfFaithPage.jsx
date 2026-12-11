@@ -4,40 +4,40 @@ import Footer from '../components/Footer';
 
 const beliefs = [
   {
-    title: 'The Holy Scripture',
-    body: 'We believe the Bible — both Old and New Testaments — is the inspired, infallible, and authoritative Word of God. It is the supreme and final authority in all matters of faith and conduct.',
-  },
-  {
     title: 'The Trinity',
-    body: 'We believe in one God, eternally existing in three persons: Father, Son, and Holy Spirit. Each person is fully God, co-equal and co-eternal, distinct yet one in essence and purpose.',
+    body: 'We believe in one God — Father, Son and Holy Spirit, Creator of all things.',
   },
   {
-    title: 'Jesus Christ',
-    body: 'We believe in the deity and humanity of Jesus Christ — that He was conceived by the Holy Spirit, born of the Virgin Mary, lived a sinless life, died on the cross as an atoning sacrifice for our sins, rose bodily from the dead, and ascended to the right hand of the Father.',
+    title: 'The Lord Jesus Christ',
+    body: 'We believe that the Lord Jesus Christ, the only begotten Son of God, was conceived of the Holy Spirit, born of the Virgin Mary, was crucified, died, was buried, was resurrected, ascended into heaven, and is now seated at the right hand of God the Father and is true God and true man.',
   },
   {
-    title: 'Salvation',
-    body: 'We believe that salvation is by grace alone through faith alone in Christ alone. Every person is born in sin and can only be reconciled to God through repentance and faith in the Lord Jesus Christ.',
-  },
-  {
-    title: 'The Holy Spirit',
-    body: 'We believe in the present ministry of the Holy Spirit, who indwells every believer and empowers them for godly living and service. We believe in the gifts of the Spirit for the edification of the Church.',
-  },
-  {
-    title: 'The Church',
-    body: 'We believe in the universal Church — the body and bride of Christ — made up of all who have been born again by the Spirit of God. The local church gathers to worship, disciple, and serve as a witness to the world.',
-  },
-  {
-    title: 'Water Baptism & Communion',
-    body: 'We believe in water baptism as an outward declaration of an inward faith, and in the Lord\'s Supper (Communion) as a memorial of Christ\'s death and a proclamation of His return.',
-  },
-  {
-    title: 'The Second Coming',
-    body: 'We believe in the personal, visible, and glorious return of the Lord Jesus Christ. At His coming, the dead in Christ shall rise first, and those who are alive shall be caught up to be with Him forever.',
+    title: 'The Holy Scripture',
+    body: 'We believe the Bible in its entirety to be the inspired Word of God and the infallible rule of faith and conduct.',
   },
   {
     title: 'Resurrection & Eternal Life',
-    body: 'We believe in the bodily resurrection of the dead — the saved to everlasting life in the presence of God, and the unsaved to everlasting separation from God.',
+    body: 'We believe in the resurrection of the dead, the eternal happiness of the saved, and the eternal punishment of the lost.',
+  },
+  {
+    title: 'Salvation & Sanctification',
+    body: 'We believe in personal salvation of believers through the shed blood of Jesus Christ. We believe in sanctification through the Word of God and by the Holy Spirit, and we believe in personal holiness, purity of heart and life.',
+  },
+  {
+    title: 'Divine Healing',
+    body: 'We believe in divine healing, through faith in the name of Jesus Christ, and that healing is included in the redemption.',
+  },
+  {
+    title: 'Water Baptism & The Holy Spirit',
+    body: 'We believe in water baptism, in the baptism in the Holy Spirit as distinct from the new birth, in speaking with tongues as the Spirit of God gives utterance (Acts 2:4), in the gifts of the Spirit, and the evidence of the fruit of the Spirit.',
+  },
+  {
+    title: 'Available to All Believers',
+    body: 'We believe that all of these are available to believers.',
+  },
+  {
+    title: 'The Second Coming',
+    body: 'We believe in the Christian\'s hope — the soon-coming, personal return of the Lord Jesus Christ.',
   },
 ];
 
