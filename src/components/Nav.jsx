@@ -29,8 +29,9 @@ export default function Nav() {
   }, [drawerOpen]);
 
   const navLinks = [
-    { href: '/#story',      label: 'Our Story' },
-    { href: '/#branches',   label: 'Branches' },
+    { href: '/#story',               label: 'Our Story' },
+    { href: '/statement-of-faith',   label: 'Statement of Faith' },
+    { href: '/#branches',            label: 'Branches' },
     { href: '/#ministries', label: 'Ministries' },
     { href: '/#gallery',    label: 'Gallery' },
     { href: '/events',      label: 'Events' },

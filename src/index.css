@@ -2988,3 +2988,106 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   }
   .ep__meta-item { white-space: normal; }
 }
+
+/* ─────────────────────────────────────────
+   STATEMENT OF FAITH PAGE
+───────────────────────────────────────── */
+.sof__hero {
+  background: var(--c-ink);
+  padding: clamp(80px, 10vw, 140px) 0 clamp(48px, 6vw, 80px);
+}
+.sof__hero-inner { max-width: 720px; }
+.sof__eyebrow {
+  font-family: var(--f-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--c-green);
+  margin-bottom: 16px;
+}
+.sof__heading {
+  font-family: var(--f-serif);
+  font-size: clamp(40px, 6vw, 76px);
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+.sof__heading em { font-style: italic; color: var(--c-green); }
+.sof__sub {
+  font-family: var(--f-sans);
+  font-size: clamp(15px, 1.6vw, 18px);
+  color: rgba(255,255,255,0.65);
+  line-height: 1.65;
+  max-width: 560px;
+}
+
+.sof__beliefs {
+  background: var(--c-cream);
+  padding: clamp(48px, 6vw, 96px) 0;
+}
+.sof__beliefs-inner {
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.sof__item {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 24px;
+  padding: clamp(28px, 4vw, 40px) 0;
+  border-bottom: 1px solid var(--c-line);
+}
+.sof__item:first-child { border-top: 1px solid var(--c-line); }
+.sof__item-num {
+  font-family: var(--f-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--c-muted);
+  padding-top: 4px;
+}
+.sof__item-title {
+  font-family: var(--f-serif);
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 400;
+  color: var(--c-ink);
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+.sof__item-text {
+  font-family: var(--f-sans);
+  font-size: clamp(14px, 1.4vw, 16px);
+  color: var(--c-muted);
+  line-height: 1.7;
+}
+
+.sof__cta {
+  background: var(--c-ink-2);
+  padding: clamp(56px, 7vw, 100px) 0;
+  text-align: center;
+}
+.sof__cta-inner { max-width: 580px; }
+.sof__cta-heading {
+  font-family: var(--f-serif);
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+.sof__cta-heading em { font-style: italic; color: var(--c-green); }
+.sof__cta-sub {
+  font-family: var(--f-sans);
+  font-size: 16px;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+.sof__cta .btn--primary { background: var(--c-cream); color: var(--c-ink); }
+.sof__cta .btn--primary:hover { background: var(--c-green); color: #fff; }
+
+@media (max-width: 600px) {
+  .sof__item { grid-template-columns: 1fr; gap: 8px; }
+  .sof__item-num { display: none; }
+}

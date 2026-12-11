@@ -19,6 +19,7 @@ import CareSharePage from './pages/CareSharePage';
 import CareShareProgramPage from './pages/CareShareProgramPage';
 import YouthPage from './pages/YouthPage';
 import EventsPage from './pages/EventsPage';
+import StatementOfFaithPage from './pages/StatementOfFaithPage';
 import ScrollToTop from './components/ScrollToTop';
 
 function HomePage() {
@@ -63,6 +64,7 @@ export default function App() {
         <Route path="/care-share/:programId" element={<CareShareProgramPage />} />
         <Route path="/youth" element={<YouthPage />} />
         <Route path="/events" element={<EventsPage />} />
+        <Route path="/statement-of-faith" element={<StatementOfFaithPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
