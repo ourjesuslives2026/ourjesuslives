@@ -100,7 +100,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 14px 22px;
+  padding: 10px 22px;
   border-radius: 999px;
   font-family: var(--f-sans);
   font-weight: 500;
@@ -129,7 +129,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   letter-spacing: 0.02em;
 }
 .btn--ghost-sm:hover { background: rgba(16,24,40,0.05); }
-.btn--lg { padding: 18px 28px; font-size: 16px; }
+.btn--lg { padding: 13px 28px; font-size: 16px; }
 
 /* TOP BAR */
 .topbar {
@@ -444,7 +444,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   align-items: center;
   gap: 7px;
   font-family: var(--f-sans);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   color: rgba(255,255,255,0.75);
   text-decoration: none;
@@ -1418,6 +1418,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   .hero__sub-full { font-size: 15px; }
   .hero__cta-full { flex-direction: column; align-items: center; }
   .hero__cta-full .btn { width: 100%; max-width: 280px; justify-content: center; }
+}
+@media (max-width: 600px) {
+  .btn--lg { width: 100%; justify-content: center; }
 }
 
 /* ─────────────────────────────────────────
