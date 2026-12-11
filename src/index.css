@@ -1420,7 +1420,10 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   .hero__cta-full .btn { width: 100%; max-width: 280px; justify-content: center; }
 }
 @media (max-width: 600px) {
-  .btn--lg { width: 100%; justify-content: center; }
+  .btn--lg { width: 100%; max-width: none; justify-content: center; }
+  .hero__cta-full { width: 100%; }
+  .hero__cta-full .btn { max-width: none; }
+  .hero__bottom { width: 100%; }
 }
 
 /* ─────────────────────────────────────────
