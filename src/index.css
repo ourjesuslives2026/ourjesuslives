@@ -1905,6 +1905,16 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
   margin-top: 8px;
 }
 
+@media (max-width: 600px) {
+  .cs__donate-actions {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .cs__donate-divider {
+    transform: none;
+  }
+}
+
 .cs__donate-btn-wrap {
   display: flex;
   flex-direction: column;
