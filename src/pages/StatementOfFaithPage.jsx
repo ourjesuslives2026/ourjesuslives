@@ -3,42 +3,15 @@ import Nav from '../components/Nav';
 import Footer from '../components/Footer';
 
 const beliefs = [
-  {
-    title: 'The Trinity',
-    body: 'We believe in one God — Father, Son and Holy Spirit, Creator of all things.',
-  },
-  {
-    title: 'The Lord Jesus Christ',
-    body: 'We believe that the Lord Jesus Christ, the only begotten Son of God, was conceived of the Holy Spirit, born of the Virgin Mary, was crucified, died, was buried, was resurrected, ascended into heaven, and is now seated at the right hand of God the Father and is true God and true man.',
-  },
-  {
-    title: 'The Holy Scripture',
-    body: 'We believe the Bible in its entirety to be the inspired Word of God and the infallible rule of faith and conduct.',
-  },
-  {
-    title: 'Resurrection & Eternal Life',
-    body: 'We believe in the resurrection of the dead, the eternal happiness of the saved, and the eternal punishment of the lost.',
-  },
-  {
-    title: 'Salvation & Sanctification',
-    body: 'We believe in personal salvation of believers through the shed blood of Jesus Christ. We believe in sanctification through the Word of God and by the Holy Spirit, and we believe in personal holiness, purity of heart and life.',
-  },
-  {
-    title: 'Divine Healing',
-    body: 'We believe in divine healing, through faith in the name of Jesus Christ, and that healing is included in the redemption.',
-  },
-  {
-    title: 'Water Baptism & The Holy Spirit',
-    body: 'We believe in water baptism, in the baptism in the Holy Spirit as distinct from the new birth, in speaking with tongues as the Spirit of God gives utterance (Acts 2:4), in the gifts of the Spirit, and the evidence of the fruit of the Spirit.',
-  },
-  {
-    title: 'Available to All Believers',
-    body: 'We believe that all of these are available to believers.',
-  },
-  {
-    title: 'The Second Coming',
-    body: 'We believe in the Christian\'s hope — the soon-coming, personal return of the Lord Jesus Christ.',
-  },
+  'We Believe In One God-Father, Son And Holy Spirit, Creator Of All Things.',
+  'We Believe That The Lord Jesus Christ, The Only Begotten Son Of God, Was Conceived Of The Holy Spirit, Born Of The Virgin Mary, Was Crucified, Died, Was Buried, Was Resurrected, Ascended Into Heaven, And Is Now Seated At The Right Hand Of God The Father And Is True God And True Man.',
+  'We Believe The Bible In Its Entirety To Be The Inspired Word Of God And The Infallible Rule Of Faith And Conduct.',
+  'We Believe In The Resurrection Of The Dead, The Eternal Happiness Of The Saved, And The Eternal Punishment Of The Lost.',
+  'We Believe In Personal Salvation Of Believers Through The Shed Blood Of Jesus Christ. We Believe In Sanctification Through The Word Of God And By The Holy Spirit, And We Believe In Personal Holiness, Purity Of Heart And Life.',
+  'We Believe In Divine Healing, Through Faith In The Name Of Jesus Christ, And That Healing Is Included In The Redemption.',
+  'We Believe In Water Baptism, In The Baptism In The Holy Spirit As Distinct From The New Birth, In Speaking With Tongues As The Spirit Of God Gives Utterance (Acts 2:4), In The Gifts Of The Spirit, And The Evidence Of The Fruit Of The Spirit.',
+  'We Believe That All Of These Are Available To Believers.',
+  'We Believe In The Christian\'s Hope-The Soon-Coming, Personal Return Of The Lord Jesus Christ.',
 ];
 
 export default function StatementOfFaithPage() {
@@ -69,10 +42,7 @@ export default function StatementOfFaithPage() {
           {beliefs.map((b, i) => (
             <article key={i} className="sof__item">
               <div className="sof__item-num">{String(i + 1).padStart(2, '0')}</div>
-              <div className="sof__item-body">
-                <h2 className="sof__item-title">{b.title}</h2>
-                <p className="sof__item-text">{b.body}</p>
-              </div>
+              <p className="sof__item-text">{b}</p>
             </article>
           ))}
         </div>

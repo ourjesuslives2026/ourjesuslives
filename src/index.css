@@ -3057,9 +3057,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 }
 .sof__item-text {
   font-family: var(--f-sans);
-  font-size: clamp(14px, 1.4vw, 16px);
-  color: var(--c-muted);
-  line-height: 1.7;
+  font-size: clamp(15px, 1.5vw, 17px);
+  color: var(--c-ink);
+  line-height: 1.75;
 }
 
 .sof__cta {
