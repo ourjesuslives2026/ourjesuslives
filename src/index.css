@@ -442,28 +442,16 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .hero__events-link {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   font-family: var(--f-sans);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.85);
-  padding: 8px 18px;
-  border: 1px solid rgba(255,255,255,0.3);
-  border-radius: 999px;
-  background: rgba(16,24,40,0.4);
-  backdrop-filter: blur(8px);
-  transition: background 0.18s, color 0.18s, border-color 0.18s;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.75);
   text-decoration: none;
+  transition: color 0.18s;
 }
-.hero__events-link:hover {
-  background: rgba(255,255,255,0.12);
-  color: #fff;
-  border-color: rgba(255,255,255,0.55);
-}
+.hero__events-link:hover { color: #fff; }
 .hero__events-icon { display: flex; align-items: center; }
-.hero__events-arrow { opacity: 0.6; }
 
 .hero__copy-full { max-width: min(92%, 980px); text-align: center; margin: 0 auto; }
 .hero__copy-full .display {

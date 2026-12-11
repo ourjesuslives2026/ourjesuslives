@@ -89,13 +89,12 @@ export default function Hero() {
 
           <a href="/events" className="hero__events-link">
             <span className="hero__events-icon" aria-hidden="true">
-              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" width="18" height="18">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" width="16" height="16">
                 <rect x="3" y="4" width="14" height="14" rx="2"/>
                 <path d="M3 8h14M7 2v3M13 2v3"/>
               </svg>
             </span>
-            Upcoming Events
-            <span className="hero__events-arrow" aria-hidden="true">→</span>
+            Upcoming events
           </a>
         </div>
       </div>
