@@ -1,3 +1,5 @@
+import Seo from '../components/Seo';
+import { staticPages } from '../seo/seoData';
 import { useState, useCallback, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import TopBar from '../components/TopBar';
@@ -49,6 +51,7 @@ export default function GalleryPage() {
 
   return (
     <div className="gp">
+      <Seo {...staticPages['/gallery']} />
       <TopBar />
       <Nav />
 

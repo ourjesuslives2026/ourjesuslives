@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
+import Seo from './components/Seo';
+import { HOME } from './seo/seoData';
 import TopBar from './components/TopBar';
 import Nav from './components/Nav';
 import Hero from './components/Hero';
@@ -25,14 +26,7 @@ import ScrollToTop from './components/ScrollToTop';
 function HomePage() {
   return (
     <>
-      <Helmet>
-        <title>Our Jesus Lives | Churches in Sheffield, Mansfield & Across the UK</title>
-        <meta name="description" content="Christ-centred churches in Sheffield, Scunthorpe, Tipton, Mansfield, Barnsley, Chesterfield & Doncaster — Sunday worship in Malayalam, Tamil, Hindi & English." />
-        <link rel="canonical" href="https://www.ourjesuslives.com/" />
-        <meta property="og:url" content="https://www.ourjesuslives.com/" />
-        <meta property="og:title" content="Our Jesus Lives | Churches in Sheffield, Mansfield & Across the UK" />
-        <meta property="og:description" content="Christ-centred churches in Sheffield, Scunthorpe, Tipton, Mansfield, Barnsley, Chesterfield & Doncaster — Sunday worship in Malayalam, Tamil, Hindi & English." />
-      </Helmet>
+      <Seo {...HOME} />
       <TopBar />
       <Nav />
       <main id="top">

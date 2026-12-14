@@ -4,6 +4,8 @@ import TopBar from '../components/TopBar';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
 import { getProgramById } from '../data/careSharePrograms';
+import Seo from '../components/Seo';
+import { careShareProgramEntry } from '../seo/seoData';
 
 function PhotoLightbox({ photos, startIdx, onClose }) {
   const [idx, setIdx] = useState(startIdx);
@@ -60,6 +62,7 @@ export default function CareShareProgramPage() {
 
   return (
     <div className="csp">
+      <Seo {...careShareProgramEntry(program)} />
       <TopBar />
       <Nav />
 

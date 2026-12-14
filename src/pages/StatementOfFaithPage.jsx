@@ -1,3 +1,5 @@
+import Seo from '../components/Seo';
+import { staticPages } from '../seo/seoData';
 import { useEffect } from 'react';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
@@ -22,6 +24,7 @@ export default function StatementOfFaithPage() {
 
   return (
     <div className="sof">
+      <Seo {...staticPages['/statement-of-faith']} />
       <Nav />
 
       {/* Hero */}

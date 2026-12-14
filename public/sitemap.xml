@@ -2,32 +2,65 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.ourjesuslives.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/statement-of-faith</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/events</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/contact</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/gallery</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/youth</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/care-share</loc>
   </url>
   <url>
     <loc>https://www.ourjesuslives.com/branch/sheffield-main</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ourjesuslives.com/branch/sheffield-tamil</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/branch/sheffield-hindi</loc>
   </url>
   <url>
     <loc>https://www.ourjesuslives.com/branch/scunthorpe</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ourjesuslives.com/branch/tipton</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/branch/barnsley</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/branch/chesterfield</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/branch/doncaster</loc>
   </url>
   <url>
     <loc>https://www.ourjesuslives.com/branch/mansfield</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/care-share/uk</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/care-share/nepal</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/care-share/kerala</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/care-share/chennai</loc>
+  </url>
+  <url>
+    <loc>https://www.ourjesuslives.com/care-share/mumbai</loc>
   </url>
 </urlset>

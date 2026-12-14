@@ -1,3 +1,5 @@
+import Seo from '../components/Seo';
+import { staticPages } from '../seo/seoData';
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import QRCode from 'react-qr-code';
@@ -21,6 +23,7 @@ export default function CareSharePage() {
 
   return (
     <div className="cs">
+      <Seo {...staticPages['/care-share']} />
       <Nav />
 
       {/* Hero */}

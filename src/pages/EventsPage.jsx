@@ -1,3 +1,5 @@
+import Seo from '../components/Seo';
+import { staticPages } from '../seo/seoData';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import TopBar from '../components/TopBar';
@@ -33,6 +35,7 @@ export default function EventsPage() {
 
   return (
     <div className="ep">
+      <Seo {...staticPages['/events']} />
       <TopBar />
       <Nav />
 

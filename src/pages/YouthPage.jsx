@@ -1,3 +1,5 @@
+import Seo from '../components/Seo';
+import { staticPages } from '../seo/seoData';
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import TopBar from '../components/TopBar';
@@ -57,6 +59,7 @@ export default function YouthPage() {
 
   return (
     <div className="yp">
+      <Seo {...staticPages['/youth']} />
       <TopBar />
       <Nav />
 

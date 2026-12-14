@@ -1,3 +1,5 @@
+import Seo from '../components/Seo';
+import { staticPages } from '../seo/seoData';
 import { useState, useEffect } from 'react';
 import TopBar from '../components/TopBar';
 import Nav from '../components/Nav';
@@ -97,6 +99,7 @@ export default function ContactPage() {
 
   return (
     <div className="cp">
+      <Seo {...staticPages['/contact']} />
       <TopBar />
       <Nav />
 
